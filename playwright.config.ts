@@ -11,7 +11,7 @@ export default defineConfig({
     ['list'],
   ],
   use: {
-    baseURL: 'https://demo.playwright.dev/todomvc',
+    baseURL: 'https://demo.playwright.dev',
     trace: 'on-first-retry',
   },
   projects: [

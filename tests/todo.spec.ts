@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/todomvc');
 });
 
 test('TC-1: create a new todo', async ({ page }) => {
